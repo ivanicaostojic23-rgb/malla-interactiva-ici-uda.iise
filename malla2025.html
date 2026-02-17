@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Malla Interactiva ICI - UDA</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="background-overlay"></div>
+
+    <div class="header-logos-container">
+        <img src="logo1.png" alt="Logo UDA" class="logo-img">
+        <img src="logo2.png" alt="Logo Facultad" class="logo-img">
+        <img src="logo3.png" alt="Logo IISE" class="logo-img">
+    </div>
+
+    <img src="raton-casco.png" alt="Mascota" class="mascota-dinamica">
+
+    <header class="main-header">
+        <div class="header-top-container">
+            <div class="header-center-info">
+                <div class="menu-container">
+                    <button class="btn-menu">☰ Menú de Opciones</button>
+                    <div class="menu-content">
+                        <span class="menu-title">Mallas</span>
+                        <a href="index.html">Malla Ingeniería Civil Industrial (2018)</a>
+                        <a href="malla2025.html">Malla Ingeniería Civil Industrial (2025)</a>
+                        <hr style="border: 0; border-top: 1px solid #eee; margin: 5px 0;">
+                        <span class="menu-title">Material de apoyo</span>
+                        <a href="https://drive.google.com/drive/folders/12UfETN7VsTtq_i0mnm4wcrtHOcb9hnry?usp=sharing" target="_blank">Material Malla 2018</a>
+                        <a href="https://drive.google.com/drive/folders/1js5QB-EasNlsLUlwLlCsWYw9lrrAVGhE?usp=sharing" target="_blank">Material Malla 2025</a>
+                    </div>
+                </div>
+                <h1>Malla Interactiva Ingeniería Civil Industrial (2025)</h1>
+                <p>Universidad de Atacama</p>
+            </div>
+        </div>
+    </header>
+
+    <div class="stats-bar">
+        <span>Ramos: <b id="ramos-count">0</b> / 70</span>
+        <span>SCT Aprobados: <b id="sct-total">0</b></span>
+        <span>Avance: <b id="porcentaje">0%</b></span>
+    </div>
+
+    <div class="time-estimate" id="time-estimate">
+        Analizando avance...
+    </div>
+
+    <div class="malla-scroll-container">
+        <main id="malla-container" class="malla-wrapper"></main>
+    </div>
+
+    <div class="legend">
+        <div class="legend-item"><span class="dot dot-general"></span> General</div>
+        <div class="legend-item"><span class="dot dot-especialidad"></span> Especialidad</div>
+        <div class="legend-item"><span class="dot dot-practica" style="background: #e67e22;"></span> Práctica</div>
+        <div class="legend-item"><span class="dot dot-optativa"></span> Optativa</div>
+    </div>
+
+    <div class="controls">
+        <button class="btn share" onclick="compartirAvance()">Compartir Avance</button>
+        <button class="btn pdf" onclick="exportarPDF()">Exportar PDF</button>
+        <button class="btn reset" onclick="resetMalla()">Reiniciar Todo</button>
+    </div>
+
+    <div class="footer-branding">
+        <p class="iise-credits">Página realizada por Chapter IISE-UDA 592.</p>
+    </div>
+
+    <script src="script2025.js"></script>
+</body>
+</html>

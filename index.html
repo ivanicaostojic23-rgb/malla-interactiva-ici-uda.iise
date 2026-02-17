@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bienvenido a MiICI - UDA</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        /* Reset y Base */
+        html, body {
+            height: 100%;
+            margin: 0;
+            padding: 0;
+            overflow: hidden;
+        }
+
+        .body-portada {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: flex-start;
+            height: 100vh;
+            background-color: #f0f2f5;
+            position: relative;
+        }
+
+        /* 1. LOGOS CENTRADOS */
+        .header-logos-container {
+            width: 100%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 15px;
+            margin: 40px 0 20px 0;
+            z-index: 30;
+        }
+
+        /* 2. BLOQUE CENTRAL (TÍTULO Y BOTÓN) */
+        .content-top {
+            z-index: 20;
+            text-align: center;
+            width: 100%;
+            padding: 0 20px;
+            box-sizing: border-box;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        .welcome-text h1 {
+            color: #003366; 
+            font-size: 3rem;
+            margin: 0 0 10px 0;
+            font-weight: 800;
+            line-height: 1.2;
+        }
+
+        .welcome-text p {
+            color: #003366;
+            font-weight: 600;
+            margin: 0 0 30px 0;
+        }
+
+        .btn-portada {
+            background-color: #003366; 
+            color: white;
+            border: 3px solid #e67e22;
+            padding: 15px 45px;
+            font-size: 1.3rem;
+            border-radius: 50px;
+            cursor: pointer;
+            font-weight: bold;
+            transition: all 0.3s ease;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+        }
+
+        /* 3. ATACAMITO EN EL PISO */
+        .index-mascota {
+            position: absolute;
+            bottom: 0;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 450px;
+            opacity: 0.7;
+            z-index: 5; /* Detrás del texto pero delante del fondo */
+            pointer-events: none;
+        }
+
+        /* 4. FOOTER UNIFICADO (Igual a las mallas) */
+        .footer-container {
+            position: absolute;
+            bottom: 0;
+            width: 100%;
+            text-align: center;
+            background-color: rgba(255, 255, 255, 0.8); /* Fondo semi-transparente para que se lea sobre la mascota */
+            padding: 10px 0;
+            z-index: 100; /* Siempre por encima de todo */
+        }
+
+        .credits-text {
+            color: #333;
+            font-size: 14px;
+            margin: 0;
+            font-family: 'Segoe UI', Arial, sans-serif;
+        }
+
+        /* AJUSTES PARA CELULAR */
+        @media (max-width: 768px) {
+            .header-logos-container {
+                margin: 20px 0 10px 0;
+                gap: 8px;
+            }
+            
+            .header-logos-container .logo-img {
+                height: 35px !important;
+            }
+
+            .welcome-text h1 { 
+                font-size: 1.8rem; 
+            }
+
+            .welcome-text p {
+                font-size: 0.9rem;
+            }
+
+            .btn-portada {
+                padding: 12px 35px;
+                font-size: 1.1rem;
+            }
+
+            .index-mascota { 
+                width: 280px; /* Más pequeño para que no invada tanto el texto */
+                bottom: 40px; /* Sube un poco para no chocar con el footer */
+                opacity: 0.4; /* Más transparente en móvil para legibilidad */
+            }
+
+            .footer-container {
+                padding: 15px 0;
+            }
+            
+            .credits-text {
+                font-size: 11px;
+            }
+        }
+    </style>
+</head>
+<body class="body-portada">
+    <div class="background-overlay"></div>
+
+    <div class="header-logos-container">
+        <img src="logo1.png" alt="Logo UDA" class="logo-img">
+        <img src="logo2.png" alt="Logo Facultad" class="logo-img">
+        <img src="logo3.png" alt="Logo IISE" class="logo-img">
+    </div>
+
+    <div class="content-top">
+        <div class="welcome-text">
+            <h1>¡Bienvenido a MiICI!</h1>
+            
+        </div>
+
+        <div class="menu-container">
+            <button class="btn-portada">☰ ABRIR MENÚ</button>
+            <div class="menu-content" style="bottom: auto; top: 110%;">
+                <span class="menu-title">Mallas Interactivas</span>
+                <a href="malla2018.html">Malla Ingeniería Civil Industrial (2018)</a>
+                <a href="malla2025.html">Malla Ingeniería Civil Industrial (2025)</a>
+                <hr style="border: 0; border-top: 1px solid #eee; margin: 5px 0;">
+                <span class="menu-title">Material de apoyo</span>
+                <a href="https://drive.google.com/drive/folders/1_L4IdQmLyEwWzWE8U1TgRdNa3DLkbxEi" target="_blank">Material Malla 2018</a>
+                <a href="https://drive.google.com/drive/folders/1-R6e3on2nlqtsJaRHYPTPTv2APhNLb3M" target="_blank">Material Malla 2025</a>
+            </div>
+        </div>
+    </div>
+
+    <img src="raton-casco.png" alt="Mascota" class="index-mascota">
+
+    <footer class="footer-container">
+        <p class="credits-text">Página realizada por Chapter IISE-UDA 592.</p>
+    </footer>
+</body>
+</html>
